@@ -87,11 +87,21 @@ export function getRegistrySources(): RegistrySourceMap {
   const raw = fs.readFileSync(registryPath, "utf8");
   const manifest = JSON.parse(raw) as RegistryManifest;
 
+  const registryDir = path.join(root, "registry");
   const sources: RegistrySourceMap = {};
 
   for (const item of manifest.items) {
     const files: RegistryFileSource[] = item.files.map((fileDef) => {
-      const absPath = path.resolve(root, fileDef.path);
+      if (!fileDef.path.startsWith("registry/")) {
+        throw new Error(
+          `Expected registry file path under registry/, got: ${fileDef.path}`
+        );
+      }
+      const relPath = fileDef.path.slice("registry/".length);
+      const absPath = path.join(registryDir, relPath);
+      if (!absPath.startsWith(registryDir + path.sep)) {
+        throw new Error(`Registry file path escapes registry/: ${fileDef.path}`);
+      }
       const content = fs.readFileSync(absPath, "utf8").trimEnd();
       return {
         path: fileDef.path,
