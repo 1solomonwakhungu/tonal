@@ -7,19 +7,25 @@ const SITE_URL = "https://tonal.harlo.dev";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Tonal — Editorial Tonal UI Registry",
+    default: "Tonal — Editorial Tonal UI Registry & Tailwind v4 Design System",
     template: "%s — Tonal",
   },
   description:
-    "Flat tonal surfaces, open-source Google Sans typography, semantic status tokens, and zero bloat — shipped as a shadcn-compatible registry.",
+    "MIT-licensed shadcn compatible registry and editorial React UI kit with flat tonal surfaces, 19 copy-paste React components, 41 Tailwind v4 design tokens, WCAG AA contrast, and zero runtime bloat.",
   keywords: [
     "shadcn registry",
+    "shadcn compatible registry",
+    "Tailwind v4 design system",
     "Tailwind CSS v4",
-    "editorial UI",
-    "tonal surfaces",
-    "React components",
+    "editorial React UI kit",
+    "flat tonal surfaces",
+    "copy-paste React components",
+    "React 19",
+    "WCAG AA",
+    "zero runtime",
     "design tokens",
     "Next.js UI kit",
+    "MIT open source",
   ],
   alternates: {
     canonical: "/",
@@ -28,15 +34,15 @@ export const metadata: Metadata = {
     type: "website",
     url: SITE_URL,
     siteName: "Tonal",
-    title: "Tonal — Editorial Tonal UI Registry",
+    title: "Tonal — Editorial Tonal UI Registry & Tailwind v4 Design System",
     description:
-      "Flat tonal surfaces, open-source Google Sans typography, and zero bloat — 19 shadcn-installable primitives, blocks, and tokens.",
+      "Free MIT shadcn compatible registry with 19 copy-paste React 19 primitives, blocks, and Tailwind v4 flat tonal surface tokens — WCAG AA verified with zero UI runtime.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tonal — Editorial Tonal UI Registry",
+    title: "Tonal — Editorial Tonal UI Registry & Tailwind v4 Design System",
     description:
-      "Flat tonal surfaces, Google Sans typography, and zero bloat — shipped as a shadcn-compatible registry.",
+      "Free MIT shadcn compatible registry with flat tonal surfaces, 19 copy-paste React components, and Tailwind v4 design tokens.",
   },
 };
 

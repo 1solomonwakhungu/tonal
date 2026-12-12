@@ -9,6 +9,7 @@ import {
   Layers,
   Moon,
   Palette,
+  Scale,
   Search,
   SlidersHorizontal,
   Smartphone,
@@ -23,6 +24,7 @@ import { cn } from "@/lib/utils";
 const NAV_ITEMS = [
   { href: "/", label: "Registry" },
   { href: "/studio", label: "Studio" },
+  { href: "/compare", label: "Compare" },
   { href: "/demos/hardware", label: "Lumen Store" },
   { href: "/demos/ai", label: "Aura AI" },
   { href: "/demos/workspace", label: "Canvas" },
@@ -145,6 +147,15 @@ export function TonalShell({ children }: { children: React.ReactNode }) {
         icon: Palette,
         keywords: ["tokens", "colors", "studio", "contrast", "wcag"],
         onSelect: () => router.push("/studio"),
+      },
+      {
+        id: "nav-compare",
+        label: "Compare UI Libraries",
+        description: "Tonal vs shadcn/ui, Radix Themes, Mantine, Chakra UI & daisyUI",
+        group: "Pages & Demos",
+        icon: Scale,
+        keywords: ["compare", "shadcn", "radix", "mantine", "chakra", "daisyui", "specs", "faq"],
+        onSelect: () => router.push("/compare"),
       },
       {
         id: "demo-hardware",
@@ -375,6 +386,9 @@ export function TonalShell({ children }: { children: React.ReactNode }) {
               >
                 /r/registry.json
               </a>
+              <Link href="/compare" className="hover:text-[var(--t-ink)]">
+                Compare
+              </Link>
               <Link href="/studio" className="hover:text-[var(--t-ink)]">
                 Theme Studio
               </Link>
@@ -396,6 +410,22 @@ export function TonalShell({ children }: { children: React.ReactNode }) {
               >
                 Pulse Dashboard
               </Link>
+              <a
+                href="https://github.com/1solomonwakhungu/tonal"
+                target="_blank"
+                rel="noreferrer"
+                className="hover:text-[var(--t-ink)] transition-colors"
+              >
+                GitHub
+              </a>
+              <a
+                href="https://harlo.dev"
+                target="_blank"
+                rel="noreferrer"
+                className="hover:text-[var(--t-ink)] transition-colors"
+              >
+                harlo.dev
+              </a>
             </div>
           </div>
         </footer>
